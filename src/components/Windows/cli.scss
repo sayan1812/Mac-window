@@ -1,0 +1,27 @@
+.cli-window {
+    height: 100%;
+    overflow: auto;
+    padding-bottom: 3rem;
+    background-color: #202020d2;
+    
+
+    div[name="react-console-emulator"] {
+        height: 100%;
+        background-color: transparent !important;
+    }
+
+    .index_controls__sXDjs {
+        display: none;
+    }
+
+    .index_terminal__teubZ {
+        background-color: transparent !important;
+
+        .index_editor__JoDSg {
+            background-color: transparent !important;
+            height: 100%;
+            color: whitesmoke;
+
+        }
+    }
+}

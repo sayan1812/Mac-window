@@ -1,0 +1,37 @@
+import React from 'react'
+import "./nav.scss"
+import DateTime from './DateTime'
+
+function Nav() {
+  return (
+    <nav>
+        <div className="left">
+            <div className="apple-icon">
+                <img src="./navbar-icons/apple.svg" alt="Apple" />
+            </div>
+            <div className="nav-item">
+                <p>Priyanshu Halder</p>
+            </div>
+            <div className="nav-item">
+                <p>File</p>
+            </div>
+            <div className="nav-item">
+                <p>Window</p>
+            </div>
+            <div className="nav-item">
+                <p>Terminal</p>
+            </div>
+        </div>
+        <div className="right">
+            <div className="nav-icon">
+                <img src="/public/navbar-icons/wifi.svg" alt="Wi-Fi" />
+            </div>
+            <div className="nav-item">
+                <DateTime />
+            </div>
+        </div>
+    </nav>
+  )
+}
+
+export default Nav

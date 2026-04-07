@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=1000",
+    "title": "Scheds - A Course Schedule Generator",
+    "description": "My proudest project yet, a comprehensive course schedule generator application built with ASP.NET Core MVC.",
+    "tags": ["ASP.NET Core", "C#", "Entity Framework", "SQL Server", "Bootstrap", "jQuery"],
+    "repoLink": "https://github.com/microsoft/dotnet",
+    "demoLink": "https://dotnet.microsoft.com/"
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1000",
+    "title": "FinTrack - Personal Finance Dashboard",
+    "description": "A real-time finance tracker that visualizes spending habits using interactive charts and connects to banking APIs.",
+    "tags": ["React", "TypeScript", "Chart.js", "Node.js", "Express", "MongoDB"],
+    "repoLink": "https://github.com/facebook/react",
+    "demoLink": "https://react.dev/"
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&q=80&w=1000",
+    "title": "SecureAuth - Backend Identity Service",
+    "description": "A robust backend authentication microservice featuring JWT implementation, role-based access control, and OAuth2 integration.",
+    "tags": ["Python", "Django", "PostgreSQL", "Docker", "Redis", "JWT"],
+    "repoLink": "https://github.com/django/django",
+    "demoLink": null
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=1000",
+    "title": "ChatStream - Real-time Messaging App",
+    "description": "A lightweight chat application allowing users to create rooms and message instantly. Optimized for low latency communication.",
+    "tags": ["Vue.js", "Firebase", "Tailwind CSS", "Socket.io"],
+    "repoLink": "https://github.com/vuejs/core",
+    "demoLink": "https://vuejs.org/"
+  },
+  {
+    "id": 5,
+    "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&q=80&w=1000",
+    "title": "TerminalX - CLI Productivity Tool",
+    "description": "A command-line interface tool built to automate repetitive developer tasks and manage local environments efficiently.",
+    "tags": ["Rust", "Clap", "Tokio", "System API"],
+    "repoLink": "https://github.com/rust-lang/rust",
+    "demoLink": null
+  },
+  {
+    "id": 6,
+    "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&q=80&w=1000",
+    "title": "CodeCollab - Real-time Code Editor",
+    "description": "A collaborative coding platform where multiple users can write and edit code simultaneously with live syncing and syntax highlighting.",
+    "tags": ["React", "Node.js", "Socket.io", "Monaco Editor", "Express"],
+    "repoLink": "https://github.com/microsoft/monaco-editor",
+    "demoLink": "https://microsoft.github.io/monaco-editor/"
+  },
+  {
+    "id": 7,
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&q=80&w=1000",
+    "title": "TaskFlow - Kanban Project Manager",
+    "description": "A drag-and-drop Kanban board application to manage tasks, deadlines, and team collaboration efficiently.",
+    "tags": ["Next.js", "TypeScript", "Tailwind CSS", "Firebase", "DnD"],
+    "repoLink": "https://github.com/vercel/next.js",
+    "demoLink": "https://nextjs.org/"
+  },
+  {
+    "id": 8,
+    "image": "https://plus.unsplash.com/premium_photo-1668487827037-7b88850dea9c?q=80&w=1112&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "MedCare - Online Appointment System",
+    "description": "A healthcare platform for booking doctor appointments, managing patient records, and sending automated reminders.",
+    "tags": ["Angular", "Node.js", "MongoDB", "Express", "Bootstrap"],
+    "repoLink": "https://github.com/angular/angular",
+    "demoLink": "https://angular.io/"
+  },
+  {
+    "id": 9,
+    "image": "https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&q=80&w=1000",
+    "title": "ShopEase - E-commerce Platform",
+    "description": "A full-stack e-commerce website featuring product listings, cart functionality, payment gateway integration, and order tracking.",
+    "tags": ["React", "Redux", "Node.js", "Stripe API", "MongoDB"],
+    "repoLink": "https://github.com/stripe/stripe-node",
+    "demoLink": "https://stripe.com/"
+  },
+  {
+    "id": 10,
+    "image": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&q=80&w=1000",
+    "title": "DevBlog - Markdown Blogging Platform",
+    "description": "A developer-focused blogging platform supporting Markdown, syntax highlighting, and SEO optimization.",
+    "tags": ["Gatsby", "GraphQL", "Markdown", "Netlify", "React"],
+    "repoLink": "https://github.com/gatsbyjs/gatsby",
+    "demoLink": "https://www.gatsbyjs.com/"
+  },
+  {
+    "id": 11,
+    "image": "https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&q=80&w=1000",
+    "title": "WeatherCast - Live Weather Dashboard",
+    "description": "A weather forecasting app that fetches real-time data from APIs and displays temperature, humidity, and forecasts visually.",
+    "tags": ["JavaScript", "OpenWeather API", "HTML", "CSS", "Chart.js"],
+    "repoLink": "https://github.com/chartjs/Chart.js",
+    "demoLink": "https://www.chartjs.org/"
+  },
+  {
+    "id": 12,
+    "image": "https://images.unsplash.com/photo-1580894908361-967195033215?auto=format&fit=crop&q=80&w=1000",
+    "title": "FitTrack - Fitness Monitoring App",
+    "description": "An application to track workouts, calories, and progress with analytics and goal-setting features.",
+    "tags": ["Flutter", "Firebase", "Dart", "REST API"],
+    "repoLink": "https://github.com/flutter/flutter",
+    "demoLink": "https://flutter.dev/"
+  },
+  {
+    "id": 13,
+    "image": "https://images.unsplash.com/photo-1587620962725-abab7fe55159?auto=format&fit=crop&q=80&w=1000",
+    "title": "AI Resume Parser",
+    "description": "An AI-powered tool that extracts structured information from resumes using NLP and Named Entity Recognition.",
+    "tags": ["Python", "FastAPI", "spaCy", "NLP", "Machine Learning"],
+    "repoLink": "https://github.com/explosion/spaCy",
+    "demoLink": null
+  },
+  {
+    "id": 14,
+    "image": "https://images.unsplash.com/photo-1593642634315-48f5414c3ad9?auto=format&fit=crop&q=80&w=1000",
+    "title": "StreamFlix - Video Streaming Platform",
+    "description": "A Netflix-inspired streaming app with video playback, authentication, and content categorization.",
+    "tags": ["React", "Firebase", "Node.js", "Video.js", "JWT"],
+    "repoLink": "https://github.com/videojs/video.js",
+    "demoLink": "https://videojs.com/"
+  },
+  {
+    "id": 15,
+    "image": "https://plus.unsplash.com/premium_photo-1754244539237-3278cab88e56?q=80&w=1355&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "SmartHome IoT Dashboard",
+    "description": "A dashboard to monitor and control IoT devices like temperature sensors, lights, and gas detectors in real-time.",
+    "tags": ["IoT", "Arduino", "MQTT", "Node.js", "React"],
+    "repoLink": "https://github.com/eclipse/mosquitto",
+    "demoLink": "https://mosquitto.org/"
+  }
+]

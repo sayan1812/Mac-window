@@ -1,0 +1,9 @@
+.resume-window {
+    block-size: 100%;
+    overflow: auto;
+
+    iframe {
+        inline-size: 100%;
+        block-size: 100%;
+    }
+}
